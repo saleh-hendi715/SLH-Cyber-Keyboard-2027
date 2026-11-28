@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.SLHKeyboard" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#38BDF8</item>
+        <item name="colorPrimaryVariant">#171C2B</item>
+        <item name="colorOnPrimary">#0F172A</item>
+        <item name="colorSecondary">#D4AF37</item>
+        <item name="android:statusBarColor">#171C2B</item>
+        <item name="android:navigationBarColor">#171C2B</item>
+    </style>
+</resources>
